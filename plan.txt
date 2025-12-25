@@ -1,0 +1,103 @@
+1. ✓ Czytanie o C#
+  - Spojrzeć sobie dokładnie na quirki tego języka oraz oraz czemu jest tak
+  popularny. ✓
+  - Zrozumieć strukturę projektową podczas pisania w C#. ✓
+
+2. ✓ Zaplanowanie logiki aplikacji
+  - Dokładnie sobie rozpisać jak powinien wyglądać prototyp aplikacji oraz jakie
+  ew. rozszerzenia może mieć, by wiedzieć w którą stronę przygotować kod. ✓
+  - Zaorać dotychczasowy kod jaki został napisany. Można zostawić jedynie
+  utworzony baner. ✓
+
+3. Rozpisanie wszystkiego
+  - Utworzyć kolejne punkty tego planu, by mieć poszczególne punkty kontrolne,
+  według których będzie można działać. ✓
+  - Starać się przejrzeć jeszcze raz całą listę, by nie było za wiele dużych
+  punktów. Punkty powinny być mega prostymi taskami, które szybko będzie
+  można robić i odhaczać sobie. ✓
+
+A. Logika aplikacji
+  - Wypisanie baneru witającego użytkownika oraz podanie wyboru 2 sposbów
+  wylosowania cytatu: całkowicie losowego lub losowego z wybranym (filtr)
+  autorem / postacią, a także wyboru wyjścia z aplikacji.
+  - Po wybraniu przez użytkownika opcji następuje wypisanie wylosowanego cytatu
+  oraz wypisanie opcji, gdzie tym razem będą nimi: ponowne wylosowanie z taką
+  samą opcją lub zmiana na drugą opcję, lub opcja 3. - wyjście z aplikacji.
+  - Pobranie od użytkownika wyboru powinno być wykonane przez tę samą metodę,
+  która to będzie brała za argument stan aplikacji. Będzie on posiadać tekst /
+  template tekstu z proponowanymi opcjami dla użytkownika i mapowanie opcji.
+  - W drugim stanie aplikacji będzie wymagane dostosowanie template opcji, by
+  było skazane, że możliwy jest wybór drugiego sposobu losowania cytatów, a to
+  się zmienia w zależności jaki jest obecny wybór. Może zostać to wykonane
+  (może) za pomocą properties powiązanych z hintem.
+  - Wyjście z aplikacji będzie także następowało, gdy podany zostanie
+  jakikolwiek inny wybór niż konkretne sposoby losowania, także litery, pusty
+  wybór, czy liczy większe niż wskazywane w menu będą się do tego wliczać.
+  - Baza cytatów będzie ładowana za pierwszym razem i będzie cała w pamięci
+  aplikacji. Dopiero z takiego załadowanego fragmentu będzie losowany cytat
+  dla użytkownika. Same cytaty będą przechowywane w postaci structów z polami
+  "postać" oraz "cytat".
+
+4. ✓ Nowy początek
+  - Utworzyć szkielet logiki aplikacji i podstawowe funkcje. ✓
+  - Zapełnić te funkcje mock'owymi wartościami i zwrotami, by aplikacja
+  kompilowała się i działała. ✓
+  - Stworzyć klasę QuotePicker, która będzie przechowywała bazę cytatów
+  i zwracała je po wylosowaniu. ✓
+  - Stworzyć enum z wyborami użytkownika jakich może dokonać. ✓
+
+5. ✓ Stany aplikacji
+  - Przygotować strukturę stanu aplikacji wraz z danymi jakie będzie on
+  przechowywał. ✓
+  - Przetestować w prototypie aplikacji. ✓
+
+6. ✓ Pobieranie wyboru przez użytkownika
+  - Stworzyć szkielet funkcji pobierającej wybór od użytkownika. ✓
+  - Dodać logikę do funkcji tak by działała z przyjętymi wyżej założeniami. ✓
+  - Przetestować ją wraz z możliwością zmiany etapu aplikacji (jak tylko
+  będzie zaimplementowana). ✓
+
+7. ✓ Losowanie cytatu - bez filtrowania
+  - Stworzyć funkcję losującą jeden cytat z całego zbioru cytatów. ✓
+  - Podpiąć ją pod ogólną funkcję cytowania, by była zależna od wybranego przez
+  użytkownika wyboru losowania. ✓
+
+8. ✓ Losowanie cytatu - z filtrem postaci
+  - Stworzyć funkcję losującą jeden cytat ze zbioru ograniczonego wybraną
+  postacią przez użytkownika. Filtr będzie stringiem, który będzie lowercase i
+  tak samo powinien być autor cytatu z listy. ✓ 
+  - Podpiąć tę funkcję do ogólnej funkcji cytowania tak samo jak w poprzednim
+  punkcie. ✓
+
+9. ✓ Pobranie od użytkownika filtru postaci
+  - Przygotować po stronie aplikacji pobranie postaci od użytkownika po wybraniu
+  opcji filtrowanego losowania. ✓
+  - Prztestować to pobieranie na różnych postaciach i zweryfikować od razu z
+  funkcją losującą cytaty. ✓
+
+10. ✓ Podpowiedzi wyborów
+  - Uzupełnić podpowiedzi jakie posiadają odpowiednie etapy programu, tak by się
+  zgadzały z opcjami ustawionymi w ich mappingu. ✓
+
+11. ✓ Odczytywanie cytatów z pliku
+  - Dodać funkcję otwierającą wskazany plik i pobraniu jego zawartości jako
+  string'a lub string[]'a. ✓
+  - Zaimplementować główną funkcję, która to z otrzymanej zawartości pliku
+  wydobędzie cytaty za pomocą separatorów itd., a następnie doda je do głównej
+  listy klasy. ✓
+  - Sprawdzić losowanie cytatów z poprzednich punktów na takiej liście
+  odczytanej z pliku. ✓
+
+12. ✓ Refactor
+  - Sprawdzić dokładnie cały kod a następnie postarać się porównać go z chatem
+  lub jakimiś innymi źródłami, które mogłyby zweryfikować, czy jest on poprawny
+  i idiomatyczny z C#. ✓
+  - W przypadku złych praktyk, dowiedzieć się czemu jest to niepoprawne i
+  postarać się następnym razem nie robić takich błędów. ✓
+
+13. ✓ Testowanie i poprawa
+  - Zrobić główne, testowe uruchomienie aplikacji i sprawdzenie, czy wszstko
+  działa od strony użytkownika, który bardzo by chciał by zepsuć taką
+  aplikację. ✓
+  - W przypadku, gdyby jakiś błąd się ukazał, naprawić go i powtórzyć cały
+  proces jeszcze raz. ✓
